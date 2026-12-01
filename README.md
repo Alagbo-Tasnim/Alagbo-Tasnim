@@ -1,19 +1,16 @@
 
 <!-- ==================== HEADER ==================== -->
 
-
-<!-- ==================== PERSONAL HEADER ==================== -->
-
 <div align="center">
 
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:173c35,100:302044&height=220&section=header&text=Hey,%20I'm%20Tasnim&fontSize=56&fontColor=e6edf3&fontAlignY=42&animation=fadeIn&fontAlign=50"
   width="100%"
-  alt="Hey, I'm Tasnim"
+  alt="Hello, I'm Tasnim"
 />
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1200&color=A371F7&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+undergraduate;Building+in+code.+Thinking+in+data.;Exploring+the+intersection+of+technology+%26+creativity."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1200&color=A371F7&center=true&vCenter=true&width=650&height=45&lines=Computer%20Science%20undergraduate%20focused%20on%20software%20development%20and%20data%20engineering.;Building%20in%20code.%20Thinking%20in%20data."
   alt="Personal tagline"
 />
 
