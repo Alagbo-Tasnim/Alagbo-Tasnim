@@ -1,30 +1,16 @@
-
-<!-- ==================== HEADER ==================== -->
+<!-- ATMOSPHERIC HEADER -->
 
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:173c35,100:302044&height=220&section=header&text=Hey,%20I'm%20Tasnim&fontSize=56&fontColor=e6edf3&fontAlignY=42&animation=fadeIn&fontAlign=50"
+  src="https://capsule-render.vercel.app/api?type=venom&color=0:10151A,35:173C35,70:302044,100:10151A&height=260&section=header&text=Building%20in%20code.%20Thinking%20in%20data.&fontSize=27&fontColor=E6EDF3&fontAlignY=43&fontFamily=Segoe%20UI&animation=twinkling&desc=Computer%20Science%20undergraduate%20focused%20on%20software%20development%20and%20data%20engineering.&descSize=13&descColor=B8C4C8&descAlignY=65"
   width="100%"
-  alt="Hello, I'm Tasnim"
+  alt="Building in code. Thinking in data."
 />
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1200&color=A371F7&center=true&vCenter=true&width=650&height=45&lines=Computer%20Science%20undergraduate%20focused%20on%20software%20development%20and%20data%20engineering.;Building%20in%20code.%20Thinking%20in%20data."
-  alt="Personal tagline"
-/>
-
-<br/>
-
-<sub>
-  <b>CODE</b> &nbsp;·&nbsp; DATA &nbsp;·&nbsp; CREATIVITY
-</sub>
-
-<br/><br/>
 
 </div>
 
-<!-- ==================== END HEADER ==================== -->
+<!-- END HEADER -->
 
 
 <p align="center">
