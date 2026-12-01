@@ -1,17 +1,14 @@
-<!-- ATMOSPHERIC HEADER -->
+<!-- ==================== HEADER ==================== -->
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/Alagbo-Tasnim">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hi!%20I'm%20Tasnim" alt="Hi! I'm Tasnim" />
+  </a>
+</p>
 
-<img
-  src="https://capsule-render.vercel.app/api?type=venom&color=0:10151A,35:173C35,70:302044,100:10151A&height=260&section=header&text=Building%20in%20code.%20Thinking%20in%20data.&fontSize=27&fontColor=E6EDF3&fontAlignY=43&fontFamily=Segoe%20UI&animation=twinkling&desc=Computer%20Science%20undergraduate%20focused%20on%20software%20development%20and%20data%20engineering.&descSize=13&descColor=B8C4C8&descAlignY=65"
-  width="100%"
-  alt="Building in code. Thinking in data."
-/>
-
-</div>
-
-<!-- END HEADER -->
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=900&height=44&lines=Computer%20Science%20undergraduate%20focused%20on%20software%20development%20and%20data%20engineering.;Building%20in%20code.%20Thinking%20in%20data.;Curious%20mind.%20Creative%20approach.%20Endless%20possibilities." alt="Typing headlines" />
+</p>
 
 <p align="center">
   <a href="https://github.com/Alagbo-Tasnim">
