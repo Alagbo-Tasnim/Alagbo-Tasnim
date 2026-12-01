@@ -1,15 +1,34 @@
 
 <!-- ==================== HEADER ==================== -->
 
-<p align="center">
-  <a href="https://github.com/Alagbo-Tasnim">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hi!%20I'm%20Tasnim" alt="Hi! I'm Tasnim" />
-  </a>
-</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=900&height=44&lines=Computer%20Science%20undergraduate%20focused%20on%20software%20development%20and%20data%20engineering.;Building%20in%20code.%20Thinking%20in%20data.;Curious%20mind.%20Creative%20approach.%20Endless%20possibilities." alt="Typing headlines" />
-</p>
+<!-- ==================== PERSONAL HEADER ==================== -->
+
+<div align="center">
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:173c35,100:302044&height=220&section=header&text=Hey,%20I'm%20Tasnim&fontSize=56&fontColor=e6edf3&fontAlignY=42&animation=fadeIn&fontAlign=50"
+  width="100%"
+  alt="Hey, I'm Tasnim"
+/>
+
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1200&color=A371F7&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+undergraduate;Building+in+code.+Thinking+in+data.;Exploring+the+intersection+of+technology+%26+creativity."
+  alt="Personal tagline"
+/>
+
+<br/>
+
+<sub>
+  <b>CODE</b> &nbsp;·&nbsp; DATA &nbsp;·&nbsp; CREATIVITY
+</sub>
+
+<br/><br/>
+
+</div>
+
+<!-- ==================== END HEADER ==================== -->
+
 
 <p align="center">
   <a href="https://github.com/Alagbo-Tasnim">
