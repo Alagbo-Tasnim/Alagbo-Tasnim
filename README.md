@@ -68,7 +68,26 @@ Computer Science student drawn to the engineering behind software, the stories h
 </p>
 
 <!-- FEATURED-PROJECTS:START -->
-<p align="center">Projects will appear here automatically after the GitHub Action runs.</p>
+
+### [practice](https://github.com/Alagbo-Tasnim/practice)
+A project I'm working on.
+
+`Various` · ⭐ 0 stars
+[Live demo](https://practice-nine-ochre.vercel.app)
+
+### [Quiet-Algorithm](https://github.com/Alagbo-Tasnim/Quiet-Algorithm)
+A project I'm working on.
+
+`JavaScript` · ⭐ 0 stars
+[Live demo](https://quiet-algorithm.vercel.app)
+
+### [LadyRed](https://github.com/Alagbo-Tasnim/LadyRed)
+A project I'm working on.
+
+`CSS` · ⭐ 0 stars
+[Live demo](https://lady-red.vercel.app)
+
+
 <!-- FEATURED-PROJECTS:END -->
 
 <p align="center">
