@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Alagbo-Tasnim">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hi!%20I'm%20Tasnim" alt="Hi! I'm Tasnim" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hi!%20I'm%20Tasnim" alt="Hi, I'm Tasnim" />
   </a>
 </p>
 
@@ -68,23 +68,23 @@ Computer Science student drawn to the engineering behind software, the stories h
 
 <!-- FEATURED-PROJECTS:START -->
 
-### [practice](https://github.com/Alagbo-Tasnim/practice)
-A project I'm working on.
-
-`Various` · ⭐ 0 stars
-[Live demo](https://practice-nine-ochre.vercel.app)
-
-### [Quiet-Algorithm](https://github.com/Alagbo-Tasnim/Quiet-Algorithm)
-A project I'm working on.
-
-`JavaScript` · ⭐ 0 stars
-[Live demo](https://quiet-algorithm.vercel.app)
-
-### [LadyRed](https://github.com/Alagbo-Tasnim/LadyRed)
-A project I'm working on.
+### [LadyRed-Portfolio](https://github.com/Alagbo-Tasnim/LadyRed-Portfolio)
+A client project.
 
 `CSS` · ⭐ 0 stars
 [Live demo](https://lady-red.vercel.app)
+
+### [codex_ity](https://github.com/Alagbo-Tasnim/codex_ity)
+A project I'm working on.
+
+`HTML` · ⭐ 0 stars
+[Live demo](https://codex-ity-by-tas.vercel.app/)
+
+### [Restaurant-menu-website](https://github.com/Alagbo-Tasnim/Restaurant-menu-website)
+A project I'm working on.
+
+`JavaScript` · ⭐ 0 stars
+[Live demo](https://nim-zys-kitchen.vercel.app)
 
 
 <!-- FEATURED-PROJECTS:END -->
