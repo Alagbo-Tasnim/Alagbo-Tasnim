@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Alagbo-Tasnim">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hi!%20I'm%20Tasnim" alt="Hi, I'm Tasnim" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=a371f7&fontSize=54&height=90&width=538&text=Hi!%20I'm%20Tasnim" alt="Hi, I'm Tasnim" />
   </a>
 </p>
 
