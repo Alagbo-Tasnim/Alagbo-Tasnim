@@ -68,23 +68,22 @@ Computer Science student drawn to the engineering behind software, the stories h
 
 <!-- FEATURED-PROJECTS:START -->
 
-### [LadyRed-Portfolio](https://github.com/Alagbo-Tasnim/LadyRed-Portfolio)
-A client project.
+### [royal-stitch](https://github.com/Alagbo-Tasnim/royal-stitch)
+A website development project for Royal Stitch, a modern African fashion and tailoring brand.
 
-`CSS` · ⭐ 0 stars
-[Live demo](https://lady-red.vercel.app)
+`Various` · ⭐ 0 stars
 
-### [codex_ity](https://github.com/Alagbo-Tasnim/codex_ity)
-A project I'm working on.
-
-`HTML` · ⭐ 0 stars
-[Live demo](https://codex-ity-by-tas.vercel.app/)
-
-### [Restaurant-menu-website](https://github.com/Alagbo-Tasnim/Restaurant-menu-website)
+### [Quiet-Algorithm](https://github.com/Alagbo-Tasnim/Quiet-Algorithm)
 A project I'm working on.
 
 `JavaScript` · ⭐ 0 stars
-[Live demo](https://nim-zys-kitchen.vercel.app)
+[Live demo](https://quiet-algorithm.vercel.app)
+
+### [LadyRed-Portfolio](https://github.com/Alagbo-Tasnim/LadyRed-Portfolio)
+A project I'm working on.
+
+`CSS` · ⭐ 0 stars
+[Live demo](https://lady-red.vercel.app)
 
 
 <!-- FEATURED-PROJECTS:END -->
