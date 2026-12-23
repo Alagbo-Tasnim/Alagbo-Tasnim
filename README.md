@@ -68,11 +68,6 @@ Computer Science student drawn to the engineering behind software, the stories h
 
 <!-- FEATURED-PROJECTS:START -->
 
-### [royal-stitch](https://github.com/Alagbo-Tasnim/royal-stitch)
-A website development project for Royal Stitch, a modern African fashion and tailoring brand.
-
-`Various` · ⭐ 0 stars
-
 ### [Quiet-Algorithm](https://github.com/Alagbo-Tasnim/Quiet-Algorithm)
 A project I'm working on.
 
@@ -84,6 +79,12 @@ A project I'm working on.
 
 `CSS` · ⭐ 0 stars
 [Live demo](https://lady-red.vercel.app)
+
+### [Restaurant-menu-website](https://github.com/Alagbo-Tasnim/Restaurant-menu-website)
+A project I'm working on.
+
+`JavaScript` · ⭐ 0 stars
+[Live demo](https://nim-zys-kitchen.vercel.app)
 
 
 <!-- FEATURED-PROJECTS:END -->
